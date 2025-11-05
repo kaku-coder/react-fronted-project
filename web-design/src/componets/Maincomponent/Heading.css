@@ -1,0 +1,11 @@
+
+
+.heading h1{
+  font-size: 13vh;
+  text-transform: uppercase;
+  text-align: flex-start;
+  line-height: 100%;
+  font-weight: 800;
+  font-family: "Roboto", sans-serif;
+  
+}

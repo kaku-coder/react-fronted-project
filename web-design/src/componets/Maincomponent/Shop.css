@@ -1,0 +1,42 @@
+.mainbutton {
+  width: 100%;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-top: 8%;
+  justify-content: flex-start; 
+  padding-left: 19%;
+}
+.mainbutton button {
+  padding: 10px 20px;
+  border-radius: 10px;
+  /* border: none; */
+  cursor: pointer;
+  font-weight: 600;
+}
+.mainbutton button:active {
+  transform: scale(0.9);
+}
+.shopnow {
+  background-color: red;
+  color: white;
+  /* Keep primary button compact when aligned right */
+  flex: 0 0 auto;
+  border: none;
+}
+.Category {
+  background-color: transparent;
+  color: inherit;
+  flex: 0 0 auto; /* do not grow */
+  margin-left: 8rem;
+  padding: 8px 14px; /* give clickable area */
+  border: 1px solid rgba(0,0,0,0.8); /* visible border */
+  border-radius: 10px;
+  transition: background-color 0.18s ease, transform 0.12s ease, border-color 0.18s ease;
+}
+
+.Category:hover{
+  background-color: rgba(0,0,0,0.06);
+  transform: translateY(-2px);
+  border-color: rgba(0,0,0,1);
+}

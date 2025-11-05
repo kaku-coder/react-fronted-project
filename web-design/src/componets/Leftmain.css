@@ -1,0 +1,10 @@
+.left{
+  height: 100%;
+  width: 50%;
+  /* border: 1px solid red; */
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+  flex-direction: column;
+  padding-top: 5%;
+}
